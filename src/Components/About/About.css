@@ -1,0 +1,19 @@
+@keyframes shine {
+  100% {
+    transform: translateX(150%);
+  }
+}
+
+.shine-effect::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  transform: translateX(-150%);
+  animation: shine 2s infinite;
+}
