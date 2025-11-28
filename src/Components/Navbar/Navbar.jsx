@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 
 export default function Navbar() {
-  const menu = ["About", "Projects", "Skills", "Certificate"];
+  const menu = ["About", "Projects", "Skills", "Certificate", "Gallery"];
   const [active, setActive] = useState("About");
 
   const scrollToSection = (id) => {
